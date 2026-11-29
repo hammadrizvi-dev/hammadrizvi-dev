@@ -28,7 +28,7 @@
 - 🏆 **Hackathons:** Participated in National/All-India College Hackathons, Unity Hackathon & Online Tech Hackathons (Solo & Team).
 - 🎯 **Focus:** Building production-style **Data Science, Advanced SQL, and AI Engineering (ML & RAG)** projects with live web demos and automated CI checks.
 - 💡 **Core Engineering Base:** Grounded in **Python, SQL, Java (OOPs), C, and Full-Stack Web (MERN)** — combining software engineering discipline with applied data & AI.
-- 🚀 **Currently Building:** Expanding **SQL-Journey** (CTEs, Window Functions, Analytics), upgrading live project previews, and shipping deployed **ML & GenAI/RAG** applications.
+- 🚀 **Currently Building:** Completed **SQL-Journey** (116 CI-verified queries across 5 modules + E-Commerce Case Study), upgrading live portfolio previews, and moving next to deployed **ML & GenAI/RAG** applications.
 
 ---
 
@@ -80,8 +80,8 @@
 ### 📌 Roadmap (2026 – 2027)
 
 - [x] **Phase 1:** Core Python, NumPy, Pandas & EDA (`Data-Science-Journey`)
-- [ ] **Phase 2 (In Progress):** Advanced SQL (CTEs, Window Functions, Business Case Studies) with Automated CI (`SQL-Journey`)
-- [ ] **Phase 3:** End-to-End Deployed Machine Learning App (Scikit-Learn + FastAPI + Streamlit)
+- [x] **Phase 2:** Advanced SQL (116 CI-verified queries: Joins, CTEs, Window Functions, Interview SQL, E-Commerce Case Study) (`SQL-Journey`)
+- [ ] **Phase 3 (Next):** End-to-End Deployed Machine Learning App (Scikit-Learn + FastAPI + Streamlit)
 - [ ] **Phase 4:** GenAI / RAG Knowledge Assistant + Live Portfolio Previews
 
 ---
